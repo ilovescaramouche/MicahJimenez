@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 2 - Formatting Text with CSS</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#eef2f7;
+    margin:0;
+}
+
+/* Header */
+header{
+    background:#34495e;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* Content container */
+.container{
+    width:80%;
+    margin:auto;
+    padding:20px;
+}
+
+/* Lesson section */
+.section{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#2c3e50;
+}
+
+/* code style */
+.code{
+    background:#f4f4f4;
+    padding:10px;
+    border-left:4px solid #3498db;
+    font-family:monospace;
+}
+
+/* Examples */
+
+.indent-example{
+    text-indent:40px;
+}
+
+.case-example{
+    text-transform:uppercase;
+}
+
+.line-example{
+    line-height:2;
+}
+
+.background-example{
+    background:yellow;
+}
+
+/* border examples */
+
+.border-solid{
+    border:3px solid black;
+    padding:10px;
+}
+
+.border-dashed{
+    border:3px dashed red;
+    padding:10px;
+}
+
+.border-double{
+    border:5px double blue;
+    padding:10px;
+}
+
+/* list example */
+
+.custom-list{
+    list-style-type:square;
+}
+
+/* pseudo elements */
+
+p::first-letter{
+    font-size:200%;
+    color:red;
+}
+
+p::first-line{
+    font-weight:bold;
+}
+
+footer{
+    background:#34495e;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Formatting Text with CSS</h1>
+<p>TLE / ICT 9 – Third Quarter (Lesson 2)</p>
+</header>
+
+<div class="container">
+
+<div class="section">
+<h2>Indenting Text</h2>
+<p>The first line of a paragraph can be indented using the <b>text-indent</b> property.</p>
+
+<div class="code">text-indent: 40px;</div>
+
+<p class="indent-example">
+This paragraph demonstrates how text-indent works in CSS. The first line of the paragraph is indented.
+</p>
+</div>
+
+<div class="section">
+<h2>Changing Text Case</h2>
+
+<div class="code">text-transform: uppercase;</div>
+
+<p class="case-example">
+this text becomes uppercase using css.
+</p>
+</div>
+
+<div class="section">
+<h2>Changing Line Spacing</h2>
+
+<div class="code">line-height: 2;</div>
+
+<p class="line-example">
+This example shows increased spacing between lines.  
+CSS line-height controls the vertical space between lines of text.
+</p>
+
+</div>
+
+<div class="section">
+<h2>Adding Background Color to Text</h2>
+
+<div class="code">background: yellow;</div>
+
+<p class="background-example">
+This text has a background color without changing the whole page background.
+</p>
+
+</div>
+
+<div class="section">
+<h2>Adding Borders</h2>
+
+<p class="border-solid">Example of a solid border.</p>
+
+<p class="border-dashed">Example of a dashed border.</p>
+
+<p class="border-double">Example of a double border.</p>
+
+</div>
+
+<div class="section">
+<h2>Creating Lists</h2>
+
+<ul class="custom-list">
+<li>Disc</li>
+<li>Circle</li>
+<li>Square</li>
+<li>Decimal</li>
+</ul>
+
+</div>
+
+<div class="section">
+<h2>Pseudo Elements</h2>
+
+<p>
+Pseudo-elements allow you to style specific parts of elements such as the first letter or first line of text.
+This paragraph demonstrates the use of <b>::first-letter</b> and <b>::first-line</b>.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+<p>ICT 9 Lesson 2 – CSS Borders, Lists, and Pseudo-elements</p>
+</footer>
+
+</body>
+</html>

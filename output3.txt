@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 4 - Formatting Border and Table</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f4f8;
+    margin:0;
+}
+
+/* Header */
+header{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Content */
+.container{
+    width:80%;
+    margin:auto;
+    padding:20px;
+}
+
+.section{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#34495e;
+}
+
+/* Code box */
+.code{
+    background:#f4f4f4;
+    padding:10px;
+    border-left:4px solid #3498db;
+    font-family:monospace;
+}
+
+/* Border examples */
+
+.border1{
+    border:3px solid black;
+    padding:10px;
+}
+
+.border2{
+    border:5px dashed red;
+    padding:10px;
+}
+
+.border3{
+    border:6px groove blue;
+    padding:10px;
+}
+
+/* Padding example */
+
+.padding-example{
+    border:3px solid green;
+    padding:20px;
+}
+
+/* Table styling */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#cccccc;
+}
+
+th, td{
+    border:2px solid black;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#666;
+    color:white;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Formatting Border & Table</h1>
+<p>TLE / ICT 9 – Third Quarter (Lesson 4)</p>
+</header>
+
+<div class="container">
+
+<div class="section">
+<h2>Adding a Border</h2>
+
+<p>You can create borders using the <b>border</b>, <b>border-style</b>, <b>border-width</b>, and <b>border-color</b> properties.</p>
+
+<div class="code">
+border: 3px solid black;
+</div>
+
+<p class="border1">Example of a solid border.</p>
+<p class="border2">Example of a dashed border.</p>
+<p class="border3">Example of a groove border.</p>
+
+</div>
+
+<div class="section">
+
+<h2>Border Width</h2>
+
+<div class="code">
+border-width: thin | medium | thick | 10px;
+</div>
+
+<p>You can also control individual borders:</p>
+
+<div class="code">
+border-top-width:10px;<br>
+border-right-width:5px;<br>
+border-bottom-width:3px;<br>
+border-left-width:2px;
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Border Color</h2>
+
+<div class="code">
+border-color: red;
+</div>
+
+<p>Border colors can use:</p>
+
+<ul>
+<li>Color names (red, blue, violet)</li>
+<li>Hex values (#ff0000)</li>
+<li>RGB values (rgb(255,0,0))</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Padding</h2>
+
+<p>Padding controls the space between content and the border.</p>
+
+<div class="code">
+padding:20px;
+</div>
+
+<div class="padding-example">
+This box has padding. The text is spaced away from the border.
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Table Background</h2>
+
+<div class="code">
+table { background-color: #cccccc; }
+</div>
+
+<table>
+
+<tr>
+<th>Student</th>
+<th>Subject</th>
+<th>Grade</th>
+</tr>
+
+<tr>
+<td>Maria</td>
+<td>ICT</td>
+<td>95</td>
+</tr>
+
+<tr>
+<td>John</td>
+<td>CSS</td>
+<td>93</td>
+</tr>
+
+<tr>
+<td>Ana</td>
+<td>HTML</td>
+<td>97</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="section">
+
+<h2>Table Styling</h2>
+
+<p>Tables can also be styled using CSS properties like:</p>
+
+<ul>
+<li>Text alignment</li>
+<li>Cell highlights</li>
+<li>Background color</li>
+<li>Borders</li>
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+<p>ICT 9 Lesson 4 – Formatting Border & Table</p>
+</footer>
+
+</body>
+</html>

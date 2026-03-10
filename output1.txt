@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Formatting Text with CSS</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+    padding:0;
+}
+
+/* Header */
+header{
+    background:#2c3e50;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* Container */
+.container{
+    width:80%;
+    margin:auto;
+    padding:20px;
+}
+
+/* Section design */
+.section{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#2c3e50;
+}
+
+.code{
+    background:#f1f1f1;
+    padding:10px;
+    border-left:4px solid #3498db;
+    font-family:monospace;
+}
+
+/* Example styles */
+.example1{
+    font-family:"Times New Roman", serif;
+}
+
+.example2{
+    font-size:24px;
+}
+
+.example3{
+    font-weight:bold;
+}
+
+.example4{
+    font-style:italic;
+}
+
+.example5{
+    text-align:center;
+}
+
+.example6{
+    letter-spacing:3px;
+}
+
+.example7{
+    text-decoration:underline;
+}
+
+.example8{
+    text-transform:uppercase;
+}
+
+.example9{
+    text-shadow:2px 2px 4px gray;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#2c3e50;
+    color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Formatting Text with CSS</h1>
+<p>TLE / ICT 9 – Third Quarter</p>
+</header>
+
+<div class="container">
+
+<div class="section">
+<h2>Typography</h2>
+<p>
+Typography refers to the styling and arrangement of text on a web page using 
+CSS. It controls how text appears to the user to improve readability, 
+legibility, and visual design.
+</p>
+</div>
+
+<div class="section">
+<h2>Font Properties</h2>
+
+<p><b>font-family</b> – Specifies the typeface.</p>
+<div class="code">font-family: "Times New Roman", Arial, sans-serif;</div>
+<p class="example1">Example text using Times New Roman.</p>
+
+<p><b>font-size</b> – Sets the size of the text.</p>
+<div class="code">font-size: 24px;</div>
+<p class="example2">Example larger text.</p>
+
+<p><b>font-weight</b> – Controls the thickness of text.</p>
+<div class="code">font-weight: bold;</div>
+<p class="example3">This text is bold.</p>
+
+<p><b>font-style</b> – Makes text italic or oblique.</p>
+<div class="code">font-style: italic;</div>
+<p class="example4">This text is italic.</p>
+
+</div>
+
+<div class="section">
+<h2>Text Properties</h2>
+
+<p><b>text-align</b> – Aligns the text.</p>
+<div class="code">text-align: center;</div>
+<p class="example5">This text is centered.</p>
+
+<p><b>letter-spacing</b> – Controls spacing between characters.</p>
+<div class="code">letter-spacing: 3px;</div>
+<p class="example6">SPACED TEXT</p>
+
+<p><b>text-indent</b> – Indents the first line of a paragraph.</p>
+<div class="code">text-indent: 30px;</div>
+<p style="text-indent:30px;">This paragraph demonstrates text indentation in CSS.</p>
+
+</div>
+
+<div class="section">
+<h2>Text Decoration and Transformation</h2>
+
+<p><b>text-decoration</b> – Adds lines like underline.</p>
+<div class="code">text-decoration: underline;</div>
+<p class="example7">This text is underlined.</p>
+
+<p><b>text-transform</b> – Changes capitalization.</p>
+<div class="code">text-transform: uppercase;</div>
+<p class="example8">this text becomes uppercase</p>
+
+</div>
+
+<div class="section">
+<h2>Text Shadow</h2>
+
+<p><b>text-shadow</b> – Adds shadow to text.</p>
+<div class="code">text-shadow: 2px 2px 4px gray;</div>
+<p class="example9">Shadow Text Example</p>
+
+</div>
+
+</div>
+
+<footer>
+<p>ICT 9 Lesson – Formatting Text with CSS</p>
+</footer>
+
+</body>
+</html>

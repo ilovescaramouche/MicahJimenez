@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background-image:url("background.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+background:linear-gradient(90deg,#6a0dad,#8a2be2);
+padding:15px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.5);
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+font-size:18px;
+transition:0.3s;
+}
+
+.navbar a:hover{
+color:#ffd6ff;
+text-shadow:0 0 8px white;
+}
+
+/* BIG HEADLINES */
+.big-headline{
+text-align:center;
+font-size:45px;
+margin-top:60px;
+margin-bottom:20px;
+text-shadow:0 0 15px #d8a6ff;
+}
+
+/* EVENT SECTION */
+.event-section{
+width:85%;
+margin:auto;
+margin-top:40px;
+text-align:center;
+background:rgba(0,0,0,0.35);
+padding:30px;
+border-radius:15px;
+backdrop-filter:blur(5px);
+box-shadow:0 0 20px rgba(128,0,255,0.4);
+}
+
+/* EVENT TITLE */
+.event-title{
+font-size:28px;
+margin-bottom:20px;
+text-shadow:0 0 10px #c084ff;
+}
+
+/* MEDIA ROW */
+.media-row{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+margin-bottom:15px;
+}
+
+/* IMAGE STYLE */
+.media-row img{
+width:300px;
+border-radius:12px;
+transition:0.4s;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.media-row img:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px #b266ff;
+}
+
+/* VIDEO STYLE */
+video{
+width:300px;
+border-radius:12px;
+transition:0.4s;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+video:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #b266ff;
+}
+
+/* DESCRIPTION */
+.description{
+width:70%;
+margin:auto;
+margin-bottom:45px;
+font-size:16px;
+line-height:1.6;
+background:rgba(255,255,255,0.08);
+padding:12px;
+border-radius:8px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<a href="index.html">Home</a>
+<a href="q1q2.html">Quarter 1-2</a>
+<a href="q3.html">Quarter 3</a>
+<a href="q4.html">Quarter 4</a>
+<a href="aral.html">AP Collaboration</a>
+<a href="noli.html">Noli</a>
+<a href="events.html">Events</a>
+</div>
+
+
+<!-- 3RD QUARTER -->
+<h1 class="big-headline">3rd Quarter Events</h1>
+
+<div class="event-section">
+
+<div class="event-title">Book Character Parade</div>
+
+<div class="media-row">
+<img src="parade1.jpg">
+<img src="parade2.jpg">
+</div>
+
+<div class="description">
+Participating in the Book Character Parade was a major highlight for me. By choosing a character and bringing them to life, I did more than just play dress-up; I performed a deep character analysis. I had to interpret a character’s personality and era to translate their written description into a visual costume. This taught me how to use symbols to communicate an identity—a skill I know will help me in journalism and media.
+
+Stepping into my character’s shoes also gave me a boost in performance confidence. Walking in front of the whole school was a lesson in public speaking without words, helping me build a "stage presence" that I can use in my SSLG duties. It also helped me practice empathy by seeing the world through someone else's eyes for a day, which connects perfectly to my goal of becoming a psychologist. Overall, the event showed me how to be resourceful with my materials and how a single creative idea can tell a powerful story to an audience.
+</div>
+
+
+<div class="event-title">UN Month</div>
+
+<div class="media-row">
+<img src="un1.jpg">
+<img src="un2.jpg">
+</div>
+
+<div class="description">
+For our United Nations Month celebration, I learned that this event is much more than just a display of colorful flags and traditional costumes; it is a global lesson in cultural diplomacy and unity. By representing a specific assigned country, I had to research its unique traditions, values, and contributions to the world, which helped me develop a deeper global perspective. This experience showed me how the UN acts as a bridge between nations, and it reinforced the idea that despite our diverse languages and customs, we all share a common responsibility to promote peace and human rights.
+
+The celebration also gave me a practical look at collaboration and advocacy. Whether I was participating in the parade of nations, a cultural performance, or an educational exhibit, I learned how to communicate complex global issues—like climate change or poverty—to my fellow students. As someone aiming for a career in psychology, I found it fascinating to see how international cooperation relies on empathy and understanding the "collective mindset" of different cultures. Overall, the event taught me that being a global citizen means celebrating our differences while working toward a unified, sustainable future for everyone.
+</div>
+
+
+<div class="event-title">Math Idol</div>
+
+<div class="media-row">
+<img src="mathidol.jpg">
+
+<video controls>
+<source src="mathidol.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="description">
+Winning the Math Idol competition as a "make-up band" was a defining moment for me because it pushed us to combine creative artistry with academic precision. Unlike other groups that performed existing tracks, we took the challenge a step further by composing our own original song. This process taught me that math isn't just a collection of cold formulas in a textbook; it has a rhythm and a language that can be translated into music. Writing lyrics that accurately explained mathematical concepts while maintaining a catchy melody required deep focus and "outside-the-box" thinking. I learned how to simplify complex ideas so they could resonate with an audience, a skill that is essential for effective communication in journalism.
+
+The competition also taught me the true value of collaborative synergy and leadership. As a band, we had to synchronize our individual talents—from vocals to songwriting—to create a unified performance. Since I am active in the SSLG and aspire to be a psychologist, I found it fascinating to see how our group's "social chemistry" directly impacted our stage presence. We weren't just singing; we were advocating for the idea that math can be fun and accessible. This victory gave me immense confidence in my ability to lead a creative project from a blank page to a winning performance, proving that when you take the risk to be original, the reward is much greater.
+</div>
+
+
+<div class="event-title">VPOP</div>
+
+<div class="media-row">
+<img src="vpop.jpg">
+
+<video controls>
+<source src="vpop.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="description">
+Winning the VPOP performance as the reigning champions of our section was a massive achievement that taught me how to blend creative expression with moral advocacy. Unlike standard talent shows, VPOP required us to compose an original song and choreograph a dance based on a specific theme assigned during Values Month. This challenge showed me that "values" aren't just abstract concepts we talk about in class; they are living principles that can be communicated through the power of music and movement. The process of writing lyrics that embodied our assigned theme required deep reflection on ethics and character, helping me understand how to make a message both meaningful and entertaining for a large audience.
+
+From a leadership and psychological perspective, this victory was a lesson in collective morale and synchronicity. As we rehearsed our original composition and synchronized our steps, I saw firsthand how a group of diverse individuals can unite behind a single vision. Navigating the pressure of a school-wide competition while staying true to the "values" we were performing was a delicate balance. It required constant communication, patience, and mutual respect among my classmates. This experience reinforced my goal of becoming a psychologist, as it highlighted the importance of social harmony and the impact that shared creative goals can have on a community’s spirit. Taking that trophy home wasn't just about winning a contest; it was about proving that our section could stand together to champion a positive message.
+</div>
+
+</div>
+
+
+<!-- 4TH QUARTER -->
+<h1 class="big-headline">4th Quarter Events</h1>
+
+<div class="event-section">
+
+<div class="event-title">Miting De Avance</div>
+
+<div class="media-row">
+<img src="miting1.jpg">
+<img src="miting2.jpg">
+</div>
+
+<div class="description">
+Serving as the Emcee for the Miting de Avance was a bittersweet but deeply fulfilling way to conclude my three-year journey in student leadership. Since I am now part of the LG-COMEA, I took on a neutral, administrative role rather than running for office again, which gave me a unique "birds-eye view" of the entire democratic process. Standing on that stage, I wasn't just introducing names; I was facilitating the critical moment where the student body gets to question the candidates' platforms and hold them accountable before the final vote. It taught me that true leadership isn't just about holding a position, but about ensuring the integrity of the system and making sure every student's voice is heard through informed questioning.
+
+From a psychological and communications standpoint, being the Emcee for such a high-stakes event was an intense lesson in public speaking and crowd management. I had to maintain a fair and professional atmosphere while the tension was high between opposing parties. Watching the candidates navigate the "hot seat" gave me a real-world look at how people handle pressure and how they use rhetoric to win over an audience. This experience reinforced my skills in neutrality and mediation—traits that are essential for both a psychologist and a journalist. Closing this chapter of my SSLG life by helping the next generation of leaders take the stage was the perfect "full-circle" moment, proving that my commitment to service remains strong even when I’m the one holding the microphone instead of the ballot.
+</div>
+
+
+<div class="event-title">Folk Dance</div>
+
+<div class="media-row">
+<img src="folk1.jpg">
+
+<video controls>
+<source src="folkdance.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="description">
+My performance at the Folk Dance event was a unique experience because, while I wasn’t competing on the dance floor this time, I had the honor of taking the stage as a guest performer. Alongside my singing partner, Benj Antolin, I performed an intermission number as a tribute to our title as the reigning champions of last year’s Kundiman Competition for MAPEH Month. Transitioning from the high-stakes pressure of a contestant to the role of a featured performer taught me a lot about the "prestige of consistency." It showed me that winning a title is just the beginning; the real challenge and reward come from maintaining that standard of excellence and being invited back to inspire others through our craft.
+
+Performing in the middle of a folk dance competition also gave me a deeper appreciation for artistic versatility and cultural heritage. As we sang traditional Kundiman songs, I saw how our music complemented the visual storytelling of the dancers, creating a full picture of Filipino tradition. This experience was a great lesson in "audience engagement" from a non-competitive standpoint; without the need to impress a board of judges, I was able to focus entirely on the emotional connection with the crowd. For my future in psychology and journalism, this was a perfect exercise in understanding how music and performance can serve as a bridge that unites an audience, regardless of the specific medium they are there to see.
+</div>
+
+
+<div class="event-title">Battle of The Bands</div>
+
+<div class="media-row">
+<img src="bands.jpg">
+
+<video controls>
+<source src="bands.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="description">
+This final achievement with my band is probably the one closest to my heart because it represents three years of persistence, growth, and shared history. After competing for two years without winning a single group award—only seeing our keyboardist take home a minor "Best Keyboardist" title in our first year—finally being named 3rd Runner Up felt like a massive breakthrough. It wasn't just about the trophy; it was the validation that the band I’ve grown together with has finally reached a level where our collective sound and hard work are recognized by the judges. This journey taught me that "failure" in those first two years wasn't a dead end, but a necessary period of refinement where we learned how to listen to each other and perform as a single, tight unit.
+
+From a leadership and psychological perspective, this win was a powerful lesson in resilience and group cohesion. Staying together as a band after multiple losses requires a deep level of trust and a shared passion for the craft. As I navigated these three years, I saw how our social dynamics shifted from being just friends who play instruments to a professional team that can handle the pressure of a big stage. This experience has been vital for my role in the SSLG and my future as a psychologist, as it proved that "grit"—the ability to keep going despite setbacks—is what eventually leads to success. Standing on that stage and finally hearing our name called was the perfect ending to our story of growth, proving that the bond we built was our greatest strength all along. Praying to finally be the Champion next year BOTB!!
+</div>
+
+</div>
+
+</body>
+</html>

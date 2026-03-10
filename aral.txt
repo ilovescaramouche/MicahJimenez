@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>4th Quarter AP Notes</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+header {
+  background: #6a0dad;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #4b0082;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: white;
+  color: #4b0082;
+}
+
+.container {
+  width: 85%;
+  margin: 30px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.lessonBtn {
+  width: 100%;
+  padding: 18px;
+  font-size: 20px;
+  background: #7a3cff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.lessonBtn:hover {
+  background: #5b20c9;
+}
+
+.notes {
+  display: none;
+  background: #fff;
+  padding: 20px;
+  margin-top: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.flipCard {
+  background: transparent;
+  width: 200px;
+  height: 100px;
+  perspective: 1000px;
+  display: inline-block;
+  margin: 10px;
+}
+
+.flipInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flipCard:hover .flipInner {
+  transform: rotateY(180deg);
+}
+
+.flipFront, .flipBack {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.flipFront {
+  background: #8c52ff;
+  color: white;
+}
+
+.flipBack {
+  background: #f0f0f0;
+  color: #333;
+  transform: rotateY(180deg);
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.answer {
+  display: none;
+  color: green;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+img.lesson-img {
+  width: 30%;
+  margin: 5px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+img.lesson-img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.quizBtn {
+  background: #6a0dad;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.quizBtn:hover {
+  background: #4b0082;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ICT E-Portfolio | 4th Quarter Notes</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="q1q2.html">1st & 2nd Quarter</a>
+<a href="q3.html">3rd Quarter</a>
+<a href="aral.html">AP Collaboration</a>
+<a href="noli.html">Noli Drama</a>
+<a href="q4.html">4th Quarter</a>
+<a href="events.html">Events</a>
+</nav>
+
+<div class="container">
+
+<h1 class="title">📚 Interactive AP Notes</h1>
+<p style="text-align:center;">Click each lesson to expand notes, see images, flip key concepts, and test your knowledge!</p>
+
+<!-- LESSON 1 -->
+<div class="lesson">
+<button class="lessonBtn" onclick="toggleNotes('lesson1')">1️⃣ Pambansang Kaunlaran</button>
+<div id="lesson1" class="notes">
+
+<h3>Konsepto ng Pag-unlad</h3>
+<p>Ang pambansang kaunlaran ay tumutukoy sa pag-unlad ng ekonomiya at kalidad ng pamumuhay ng mga mamamayan.</p>
+
+<h3>Yugto ng Pamumuhay ng Tao</h3>
+<ul>
+<li>Pangangaso at Pangingisda</li>
+<li>Pagpapastol</li>
+<li>Pagtatanim</li>
+<li>Handicraft</li>
+<li>Panahong Industriyal</li>
+</ul>
+
+<h3>Salik ng Pag-unlad</h3>
+<div class="flipCard">
+<div class="flipInner"><div class="flipFront">Likas na Yaman</div><div class="flipBack">Yamang lupa, tubig, at mineral na ginagamit sa produksyon.</div></div>
+</div>
+<div class="flipCard">
+<div class="flipInner"><div class="flipFront">Yamang Tao</div><div class="flipBack">Kakayahan at kasanayan ng mga manggagawa.</div></div>
+</div>
+<div class="flipCard">
+<div class="flipInner"><div class="flipFront">Kapital</div><div class="flipBack">Makinarya, gusali, at kagamitan sa produksyon.</div></div>
+</div>
+<div class="flipCard">
+<div class="flipInner"><div class="flipFront">Teknolohiya</div><div class="flipBack">Makabagong paraan at kagamitan sa paggawa.</div></div>
+</div>
+
+<h3>Quick Quiz</h3>
+<p>Anong sukatan ang ginagamit para sa pambansang kaunlaran?</p>
+<button class="quizBtn" onclick="showAnswer('a1')">Reveal Answer</button>
+<p id="a1" class="answer">Human Development Index (HDI)</p>
+
+<h3>Images</h3>
+<img class="lesson-img" src="https://www.aiu.edu/wp-content/uploads/2024/07/shutterstock-business-technology-1024x710.jpg">
+</div>
+</div>
+
+<!-- LESSON 2 -->
+<div class="lesson">
+<button class="lessonBtn" onclick="toggleNotes('lesson2')">2️⃣ Sektor ng Agrikultura</button>
+<div id="lesson2" class="notes">
+<p>Ang sektor ng agrikultura ay tumutukoy sa produksyon ng pagkain at hilaw na materyales mula sa lupa, kagubatan, at katubigan.</p>
+
+<h3>Sub-sektor</h3>
+<ul>
+<li>Pagsasaka (Farming)</li>
+<li>Panghahayupan</li>
+<li>Pangingisda</li>
+<li>Paggugubat</li>
+</ul>
+
+<h3>Mga Suliranin</h3>
+<ul>
+<li>Pagliit ng lupang sakahan</li>
+<li>Kakulangan ng teknolohiya</li>
+<li>Polusyon sa karagatan</li>
+<li>Climate Change</li>
+</ul>
+
+<h3>Quiz</h3>
+<p>Anong sektor ang pangunahing nagbibigay ng pagkain sa bansa?</p>
+<button class="quizBtn" onclick="showAnswer('a2')">Reveal Answer</button>
+<p id="a2" class="answer">Agrikultura</p>
+
+<h3>Images</h3>
+<img src="agri.jpg">
+</div>
+</div>
+
+<!-- LESSON 3 -->
+<div class="lesson">
+<button class="lessonBtn" onclick="toggleNotes('lesson3')">3️⃣ Sektor ng Industriya</button>
+<div id="lesson3" class="notes">
+<p>Ang sektor ng industriya ay tumutukoy sa pagproseso ng hilaw na materyales upang makabuo ng produkto.</p>
+
+<h3>Sub-sektor</h3>
+<ul>
+<li>Pagmimina</li>
+<li>Pagmamanupaktura</li>
+<li>Konstruksyon</li>
+<li>Utilities</li>
+</ul>
+
+<h3>Mahahalagang Batas</h3>
+<ul>
+<li>Oil Deregulation Law (RA 8479)</li>
+<li>Retail Trade Liberalization Act (RA 8762)</li>
+<li>Build-Operate-Transfer Law (RA 6957)</li>
+<li>Microfinancing Programs</li>
+</ul>
+
+<h3>Images</h3>
+<img src="ind.jpg"></div>
+</div>
+
+<!-- LESSON 4 -->
+<div class="lesson">
+<button class="lessonBtn" onclick="toggleNotes('lesson4')">4️⃣ Sektor ng Paglilingkod</button>
+<div id="lesson4" class="notes">
+<p>Ang sektor ng paglilingkod ay umaalalay sa produksyon, distribusyon, at serbisyo sa tao.</p>
+
+<h3>Mga Sangkap</h3>
+<ul>
+<li>Transportasyon</li>
+<li>Komunikasyon</li>
+<li>Pananalapi</li>
+<li>Kalakalan</li>
+<li>Real Estate</li>
+<li>Pampublikong Paglilingkod</li>
+</ul>
+
+<h3>Karapatan ng Manggagawa</h3>
+<ul>
+<li>13th Month Pay</li>
+<li>Holiday Pay</li>
+<li>Premium Pay</li>
+<li>Paternity Leave</li>
+<li>Brain Drain Awareness</li>
+</ul>
+
+<h3>Images</h3>
+<img src="doc.jpg"></div>
+</div>
+
+<!-- LESSON 5 -->
+<div class="lesson">
+<button class="lessonBtn" onclick="toggleNotes('lesson5')">5️⃣ Impormal na Sektor</button>
+<div id="lesson5" class="notes">
+<p>Ang impormal na sektor ay binubuo ng mga negosyong walang pormal na dokumento at hindi rehistrado.</p>
+
+<h3>Mga Halimbawa</h3>
+<ul>
+<li>Street vendors</li>
+<li>Tricycle drivers</li>
+<li>Sari-sari store</li>
+</ul>
+
+<h3>Mga Programa</h3>
+<ul>
+<li>4Ps</li>
+<li>SEA-K</li>
+<li>DILP</li>
+</ul>
+
+<h3>Images</h3>
+<img src="imp.jpg">
+</div>
+</div>
+
+<!-- LESSON 6 -->
+<div class="lesson">
+<button class="lessonBtn" onclick="toggleNotes('lesson6')">6️⃣ Kalakalang Panlabas</button>
+<div id="lesson6" class="notes">
+<p>Konsepto at mekanismo ng kalakalan sa ibang bansa.</p>
+
+<h3>Konsepto</h3>
+<ul>
+<li><b>Export</b> – Pagluluwas ng produkto</li>
+<li><b>Import</b> – Pag-aangkat ng produkto</li>
+</ul>
+
+<h3>Trade Balance</h3>
+<ul>
+<li>Trade Surplus – Mas maraming export</li>
+<li>Trade Deficit – Mas maraming import</li>
+</ul>
+
+<h3>Mga Samahan</h3>
+<ul>
+<li>WTO</li>
+<li>ASEAN</li>
+</ul>
+
+<h3>Quiz</h3>
+<p>Kapag mas marami ang import kaysa export, ito ay?</p>
+<button class="quizBtn" onclick="showAnswer('a3')">Reveal Answer</button>
+<p id="a3" class="answer">Trade Deficit</p>
+
+<h3>Images</h3>
+<img src="boat.jpg"></div>
+</div>
+
+</div>
+
+<script>
+function toggleNotes(id){
+  var x = document.getElementById(id);
+  if(x.style.display === "block"){x.style.display = "none";}
+  else{x.style.display = "block";}
+}
+
+function showAnswer(id){
+  document.getElementById(id).style.display="block";
+}
+</script>
+
+</body>
+</html>

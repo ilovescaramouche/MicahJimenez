@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ICT</title>
+  <style>
+    body {
+      background-color: #140a24;
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #f5eaff;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      background-color: #2d1b4e;
+      text-align: center;
+      padding: 15px 0;
+      box-shadow: 0 2px 10px rgba(150, 90, 255, 0.3);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar li {
+      display: inline-block;
+      margin: 0 15px;
+    }
+
+    .navbar a {
+      color: #f0eaff;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      padding: 10px 18px;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar a:hover {
+      background-color: #422c70;
+      color: #d9b7ff;
+      box-shadow: 0 0 10px rgba(187, 134, 252, 0.3);
+    }
+
+    /* Page Header */
+    header {
+      text-align: center;
+      background: linear-gradient(to right, #3a2368, #281846);
+      padding: 40px 20px;
+      border-bottom: 3px solid #b57bff;
+      box-shadow: 0 0 30px rgba(150, 100, 255, 0.2);
+    }
+
+    header h1 {
+      color: #e5cfff;
+      font-size: 2em;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #c8b1ff;
+      font-size: 1.1em;
+    }
+
+    /* Main Content Container */
+    .content {
+      padding: 40px 100px;
+    }
+
+    section {
+      background-color: rgba(50, 30, 90, 0.4);
+      backdrop-filter: blur(8px);
+      border-radius: 15px;
+      padding: 25px 30px;
+      margin-bottom: 40px;
+      box-shadow: 0 0 15px rgba(180, 130, 255, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(190, 140, 255, 0.25);
+    }
+
+    h2 {
+      color: #d0aaff;
+      border-left: 4px solid #b57bff;
+      padding-left: 10px;
+      font-size: 1.3em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      background-color: rgba(40, 20, 70, 0.6);
+      padding: 10px 15px;
+      border-radius: 8px;
+      line-height: 1.6;
+      margin: 10px 0;
+      border-left: 3px solid #a67cff;
+      transition: background-color 0.2s ease;
+    }
+
+    p:hover {
+      background-color: rgba(55, 30, 90, 0.7);
+    }
+
+    img, video {
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      max-width: 90%;
+      height: auto;
+      box-shadow: 0 0 15px rgba(170, 120, 255, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    img:hover, video:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(200, 150, 255, 0.4);
+    }
+
+    hr {
+      border: none;
+      height: 1.5px;
+      background-color: #3a2b5a;
+      margin: 40px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      color: #cbb5ff;
+      font-size: 0.9em;
+      background-color: #22143c;
+      margin-top: 50px;
+      border-top: 2px solid #b57bff;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding: 20px;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="Personal Info.html">Home Page</a></li>
+      <li><a href="About Me.html">About Me</a></li>
+      <li><a href="ICT.html">ICT</a></li>
+      <li><a href="AP.html">AP</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>INTRO TO ICT — 2ND QUARTER / EVENTS</h1>
+    <p>Welcome!!</p>
+  </header>
+
+  <div class="content">
+
+    <section>
+      <h2>The 3 Structures of a Web Page</h2>
+      <p><!DOCTYPE html>
+<html>
+<head>
+  <title>ICT</title>
+  <style>
+    body {
+      background-color: #140a24;
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #f5eaff;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      background-color: #2d1b4e;
+      text-align: center;
+      padding: 15px 0;
+      box-shadow: 0 2px 10px rgba(150, 90, 255, 0.3);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar li {
+      display: inline-block;
+      margin: 0 15px;
+    }
+
+    .navbar a {
+      color: #f0eaff;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      padding: 10px 18px;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar a:hover {
+      background-color: #422c70;
+      color: #d9b7ff;
+      box-shadow: 0 0 10px rgba(187, 134, 252, 0.3);
+    }
+
+    /* Page Header */
+    header {
+      text-align: center;
+      background: linear-gradient(to right, #3a2368, #281846);
+      padding: 40px 20px;
+      border-bottom: 3px solid #b57bff;
+      box-shadow: 0 0 30px rgba(150, 100, 255, 0.2);
+    }
+
+    header h1 {
+      color: #e5cfff;
+      font-size: 2em;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #c8b1ff;
+      font-size: 1.1em;
+    }
+
+    /* Main Content Container */
+    .content {
+      padding: 40px 100px;
+    }
+
+    section {
+      background-color: rgba(50, 30, 90, 0.4);
+      backdrop-filter: blur(8px);
+      border-radius: 15px;
+      padding: 25px 30px;
+      margin-bottom: 40px;
+      box-shadow: 0 0 15px rgba(180, 130, 255, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(190, 140, 255, 0.25);
+    }
+
+    h2 {
+      color: #d0aaff;
+      border-left: 4px solid #b57bff;
+      padding-left: 10px;
+      font-size: 1.3em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      background-color: rgba(40, 20, 70, 0.6);
+      padding: 10px 15px;
+      border-radius: 8px;
+      line-height: 1.6;
+      margin: 10px 0;
+      border-left: 3px solid #a67cff;
+      transition: background-color 0.2s ease;
+    }
+
+    p:hover {
+      background-color: rgba(55, 30, 90, 0.7);
+    }
+
+    img, video {
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      max-width: 90%;
+      height: auto;
+      box-shadow: 0 0 15px rgba(170, 120, 255, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    img:hover, video:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(200, 150, 255, 0.4);
+    }
+
+    hr {
+      border: none;
+      height: 1.5px;
+      background-color: #3a2b5a;
+      margin: 40px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      color: #cbb5ff;
+      font-size: 0.9em;
+      background-color: #22143c;
+      margin-top: 50px;
+      border-top: 2px solid #b57bff;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding: 20px;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="Personal Info.html">Home Page</a></li>
+      <li><a href="About Me.html">About Me</a></li>
+      <li><a href="ICT.html">ICT</a></li>
+      <li><a href="AP.html">AP</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>INTRO TO ICT — 2ND QUARTER / EVENTS</h1>
+    <p>KINDLY SHOW RESPECT AND BE POLITE WHEN READING THE DATA 💜</p>
+  </header>
+
+  <div class="content">
+
+    <section>
+      <h2>Lesson 1</h2>
+      <p>Through this lesson, I learned how important CSS is in making a website look neat and attractive. I used to think HTML was enough to build a webpage, but now I understand that CSS gives it life through design, color, and layout. It was interesting to see how one CSS file can control the style of many pages, which saves time and makes everything look consistent. I also learned about the three layers of a webpage which are the content, presentation, and behavior layers, and how each one works together to create a complete and interactive site. This lesson made me appreciate how much creativity and detail go into web design and it inspired me to keep learning more about how websites are made.</p>
+      <img src="p.jpeg" alt="Lesson 1">
+    </section>
+
+    <section>
+      <h2>Lesson 2</h2>
+      <p>I learned that CSS or Cascading Style Sheets help make editing easier, faster, more understandable, and properly organized. There are many kinds of edits you can make depending on the theme of the page. It helps save time and avoid unnecessary codes.</p>
+      <img src="p1.jpeg" alt="Lesson 2">
+    </section>
+
+    <section>
+      <h2>Learning About Different Ways for CSS</h2>
+      <p>I learned that we have Inline, External, and Embedded styles. These 3 types are different — Inline styling is added directly into the tag itself. For Embedded, it uses the style tag and the necessary selectors. Lastly, for External, I learned that you need to have 3 files: the TXT file, the HTML file, and the CSS design file.</p>
+      <img src="css.jpg" alt="CSS Types">
+    </section>
+
+    <!-- (continue placing all your lessons and event sections here in the same <section> format)
+         each will automatically have animation and formatting applied) -->
+
+  </div>
+
+  <footer>
+    <p>Made with 💜 by Micah Angelique R. Jimenez — ICT Portfolio</p>
+  </footer>
+
+</body>
+</html>
+</p>
+      <img src="p.jpeg" alt="Lesson 1">
+    </section>
+
+    <section>
+      <h2>Intro to the CSS</h2>
+      <p>I learned that CSS or Cascading Style Sheets help make editing easier, faster, more understandable, and properly organized. There are many kinds of edits you can make depending on the theme of the page. It helps save time and avoid unnecessary codes.</p>
+      <img src="p1.jpeg" alt="Lesson 2">
+    </section>
+
+    <section>
+      <h2>Learning About Different Ways for CSS</h2>
+      <p>I learned that we have Inline, External, and Embedded styles. These 3 types are different — Inline styling is added directly into the tag itself. For Embedded, it uses the style tag and the necessary selectors. Lastly, for External, I learned that you need to have 3 files: the TXT file, the HTML file, and the CSS design file.</p>
+      <img src="css.jpg" alt="CSS Types">
+    </section>
+
+    <!-- (continue placing all your lessons and event sections here in the same <section> format)
+         each will automatically have animation and formatting applied) -->
+
+  </div>
+
+  <footer>
+    <p>Made with 💜 by Micah Angelique R. Jimenez — ICT Portfolio</p>
+  </footer>
+
+</body>
+</html>

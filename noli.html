@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Noli Me Tangere Videos</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-image:url("background.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+}
+
+/* NAVBAR */
+.navbar{
+    background:rgba(90,0,120,0.9);
+    padding:15px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.navbar a:hover{
+    color:#ffd6ff;
+}
+
+/* TITLE */
+.header{
+    margin-top:40px;
+}
+
+.header h1{
+    font-size:40px;
+}
+
+/* VIDEO SECTION */
+.video-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+/* VIDEO CARD */
+.video-card{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px purple;
+}
+
+video{
+    width:400px;
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<a href="index.html">Home</a>
+<a href="q1q2.html">Quarter 1-2</a>
+<a href="q3.html">Quarter 3</a>
+<a href="q4.html">Quarter 4</a>
+<a href="aral.html">AP Collaboration</a>
+<a href="events.html">Events</a>
+<a href="noli.html">Noli</a>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+<h1>Noli Me Tangere Project</h1>
+<p>Here are the videos for our Noli Me Tangere presentation.</p>
+</div>
+
+<!-- VIDEOS -->
+<div class="video-container">
+
+<div class="video-card">
+<h3>Video 1</h3>
+<video controls>
+<source src="video1.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="video-card">
+<h3>Video 2</h3>
+<video controls>
+<source src="video2.mp4" type="video/mp4">
+</video>
+</div>
+
+</body>
+</html>

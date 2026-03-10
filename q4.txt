@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>4th Quarter Lessons</title>
+<link rel="stylesheet" href="stylee.css">
+
+<style>
+/* HERO */
+.header{
+    text-align:center;
+    margin-top:50px;
+    margin-bottom:30px;
+}
+
+.header h1{
+    font-size:45px;
+    text-shadow:0 0 15px #b266ff;
+}
+
+.header p{
+    font-size:18px;
+}
+
+/* NOTES CONTAINER */
+.notes-container{
+    width:80%;
+    margin:auto;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 25px purple;
+}
+
+/* SECTION HEADINGS */
+.notes-container h2{
+    color:#ffd6ff;
+    margin-top:30px;
+    border-bottom:1px solid #b266ff;
+    padding-bottom:5px;
+}
+
+/* PARAGRAPHS */
+.notes-container p{
+    font-size:18px;
+    line-height:1.6;
+    margin-top:15px;
+    color:white;
+}
+
+/* SCROLL EFFECT */
+.notes-container::-webkit-scrollbar {
+    width:10px;
+}
+
+.notes-container::-webkit-scrollbar-thumb {
+    background: #b266ff;
+    border-radius: 5px;
+}
+
+.notes-container::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.05);
+}
+
+/* NAVBAR DESIGN */
+.navbar{
+    width:100%;
+    background: rgba(90,0,120,0.9);
+    padding:15px;
+    text-align:center;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    margin:0 20px;
+    padding:8px 14px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    background:#b266ff;
+    color:white;
+}
+
+
+</style>
+
+</head>
+<body>
+
+ <!-- NAVBAR -->
+<div class="navbar">
+<a href="index.html">Home</a>
+<a href="q1q2.html">Quarter 1-2</a>
+<a href="q3.html">Quarter 3</a>
+<a href="q4.html">Quarter 4</a>
+<a href="aral.html">AP Collaboration</a>
+<a href="events.html">Events</a>
+<a href="noli.html">Noli</a>
+</div>
+
+<!-- HERO -->
+<div class="header">
+    <h1>4th Quarter Lessons</h1>
+    <p>Compilation of all lessons, notes, and activities from the 4th quarter.</p>
+</div>
+
+<!-- NOTES SECTION -->
+<div class="notes-container">
+
+<h2>Lesson 1: The Core of JavaScript</h2>
+<p>JavaScript is a powerful scripting language designed to transform static websites into dynamic, interactive user experiences. It handles everything from UI rendering and real-time content updates to complex video controls and user activity tracking. To begin coding, you only need a basic text editor and a web browser. The language operates through three basic components: objects (items in the browser you manipulate), methods (actions performed on those objects), and properties (characteristics of the objects). While JS is highly versatile, it has distinct security limitations; because the source code is sent directly to the client's browser, it cannot be perfectly concealed and is susceptible to being reverse-engineered or exploited by malicious scripts via the Document Object Model (DOM).</p>
+
+<h2>Lesson 2: Placement and Coding Standards</h2>
+<p>The execution of JavaScript is highly dependent on where the script is placed within an HTML file. Scripts in the HEAD section are pre-loaded and executed before the page fully renders, making them ideal for function calls. Conversely, scripts in the BODY section execute as the page loads, which is useful for generating content directly. For better organization and reusability, developers often use External JS files linked via a source attribute. Regardless of placement, specific coding guidelines must be followed: JavaScript is strictly case-sensitive (meaning myVar and MyVar are different), it ignores unnecessary white space between expressions, and any line breaks in the middle of a string must be handled with a backslash (\) to avoid errors. Comments can be added using // for single lines or /* ... */ for multiple lines to explain the logic without affecting the code.</p>
+
+<h2>Lesson 3: Characteristics and Data Structures</h2>
+<p>JavaScript is defined by three main characteristics: it is an interpreted language that runs line-by-line in a browser, a scripting language meant to perform repetitive tasks by providing instructions to other programs, and an object-based system. Information within JS is stored in variables, which are declared using the var keyword. These variables can hold several data types, including Strings for text, Numbers for digits, Booleans for true/false logic, Null for intentionally empty values, and Undefined for variables that haven't been assigned a value yet. When naming variables, they must start with a letter or underscore, contain no spaces or punctuation, and must strictly follow case-sensitive naming conventions to function correctly.</p>
+
+<h2>Lesson 4: Interactive Events and Logic Control</h2>
+<p>Interactivity in JavaScript is driven by Events, which are actions like mouse clicks (onclick), field changes (onchange), or page loads (onload) that trigger specific Functions. To control how a program responds to these triggers, developers use Conditional Statements. The if statement executes code only when a condition is true, while if-else and else if structures allow for multiple paths based on different criteria. For more complex scenarios involving a single variable with many potential values, the Switch Statement is used to select one of many code blocks to execute. It utilizes case labels to match values and a break command to stop the execution once the correct condition is met, ensuring the program remains efficient and accurate.</p>
+
+<!-- Add more lessons here -->
+
+</div>
+
+</body>
+</html>
